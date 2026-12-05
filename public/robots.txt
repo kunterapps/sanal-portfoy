@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sanal-portfoy.pages.dev/sitemap.xml
