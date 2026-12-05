@@ -543,7 +543,7 @@ function PortfolioApp({ portfolio, controls, sync, onOpenSync }: PortfolioAppPro
       )}
 
       {/* Page heading for search engines and screen readers; the navbar shows the visible brand */}
-      <h1 className="sr-only">Sanal Portföy: yatırım portföyü takibi</h1>
+      <h1 className="sr-only">Portföyüm: yatırım portföyü takibi</h1>
 
       {/* Top Navigation Bar */}
       <Navbar
