@@ -1,6 +1,6 @@
 {
-  "name": "Sanal Portföy",
-  "short_name": "Portföy",
+  "name": "Portföyüm",
+  "short_name": "Portföyüm",
   "description": "Hisse, TEFAS fonu, altın, döviz ve kripto varlıklarınızı tek ekranda takip edin.",
   "lang": "tr",
   "start_url": "/",
